@@ -7,7 +7,7 @@ PowerBeard was written to give users the ability to extend the functionality of 
 ###Long
 SickBeard is pretty great, but there are some limitations to its functionality and unless you know how to write code in Python you are stuck with those limitations.
 
-Powershell is growing in popularity and is being used by more and more people who have little to no experience in programming and may have never been classically trained in using computer programming languages. I am one of those people and I wanted a way to interact with SickBeard in PowerShell and since there wasn't a module already, I decided to make one. I figured that once I had a way of combining the power of SickBeard and PowerShell, I could do almost anything and hopefully you can to!
+Powershell is growing in popularity and is being used by more and more people who have little to no experience in programming and may have never been classically trained in using computer programming languages. I am one of those people and I wanted a way to interact with SickBeard in PowerShell and since there wasn't a module already, I decided to make one. I figured that once I had a way of combining the power of SickBeard and PowerShell, I could do almost anything and hopefully you can too!
 
 ## Commandline use.
 To use any of the Functions that are in the PowerBeard module, you need to first create a server connection string. You can do this in a number of ways but the easiest is to use the New-SickBeardConneciton function. You can pipe the output of New-SickBeardConnection straight into any of the functions, or you could store the output in a variable for reuse throughout a script.
